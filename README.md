@@ -3,10 +3,7 @@ Project: ciaodvd-recommender-system
 Members: Eon
 
 Dataset description: The dataset used in this project is a cleaned subset of the MovieLens ratings dataset. It contains:
-userId – unique identifier for each user
-movieId – unique identifier for each movie
-rating – rating from 1 to 5
-timestamp – time the rating was made
+userId – unique identifier for each user, movieId – unique identifier for each movie, rating – rating from 1 to 5, timestamp – time the rating was made
 
 Install dependencies: 
 git clone (https://github.com/grante3-ux/ciaodvd-recommender-system)
