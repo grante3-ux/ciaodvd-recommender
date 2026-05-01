@@ -12,7 +12,7 @@ pip install -r requirements.txt
 
 Run the Code:
 Run notebooks in order:
-EDA.ipynb → Usercf.ipynb → Svd_model.ipynb → Global_average.ipynb → Evaluation.ipynb
+EDA.ipynb  → Preprocessing.ipynb → Usercf.ipynb → Svd_model.ipynb → Global_average.ipynb → Evaluation.ipynb
 
 Results: 
 | Model | RMSE | MAE |
